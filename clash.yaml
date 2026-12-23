@@ -1,0 +1,16 @@
+# Turnstile 无感通过节点（2026-12-23 实测于 ippure.com：完全不用点自动通过）
+# 免费节点，存活与通过状态随时间变化；每日任务自动刷新本文件。
+# 合格 0 个。
+# 本轮合格为 0，未用不合格节点凑数。
+mixed-port: 7890
+allow-lan: false
+mode: rule
+ipv6: false
+proxies: []
+proxy-groups:
+- name: 手动选择
+  type: select
+  proxies:
+  - DIRECT
+rules:
+- MATCH,手动选择
