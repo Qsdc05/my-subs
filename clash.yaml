@@ -1,6 +1,6 @@
-# Egress 评分 >90 节点（2026-12-24 评于 harukili0321.github.io/egress-observatory，?ip= 查出口 IP）
+# Egress 评分 >90 节点（2026-12-25 评于 harukili0321.github.io/egress-observatory，?ip= 查出口 IP）
 # 免费节点，存活与分数随时间变化；每日任务自动刷新本文件。
-# 合格 1 个。
+# 合格 2 个。
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -8,6 +8,14 @@ log-level: info
 ipv6: false
 unified-delay: true
 proxies:
+- name: '[台湾 99分] 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick (hotick)'
+  server: dog-tw.kunlun01dns.com
+  port: 21036
+  udp: true
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
 - name: '[香港 91分] 🇭🇰 中国香港 (Hong Kong) 10 (家宽) - hotick (hotick)'
   server: ibsdsf.df6h451rh.xin
   port: 443
@@ -21,6 +29,7 @@ proxy-groups:
   type: select
   proxies:
   - 自动测速
+  - '[台湾 99分] 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick (hotick)'
   - '[香港 91分] 🇭🇰 中国香港 (Hong Kong) 10 (家宽) - hotick (hotick)'
   - DIRECT
 - name: 自动测速
@@ -29,6 +38,7 @@ proxy-groups:
   interval: 300
   tolerance: 120
   proxies:
+  - '[台湾 99分] 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - hotick (hotick)'
   - '[香港 91分] 🇭🇰 中国香港 (Hong Kong) 10 (家宽) - hotick (hotick)'
 rules:
 - MATCH,手动选择
